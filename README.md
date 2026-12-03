@@ -1,297 +1,214 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=130&section=header&text=Hey%20👋,%20ik%20ben%20Wumpxs!&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=580&lines=Software+Development+Student+%40+ROC+Hilversum;Full-Stack+Web+Developer+in+de+maak;FiveM+Scripter+(Lua+5.4)%20%7C%20Vue+%26+Supabase" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Wumpxs&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="Profile views" />
-    <img src="https://img.shields.io/badge/Focus-Vue%20%26%20Supabase-42b883?style=for-the-badge&logo=vue.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/Scripting-FiveM%20Lua%205.4-f40552?style=for-the-badge&logo=lua&logoColor=white" />
-    <img src="https://img.shields.io/badge/Status-Open%20voor%20projecten-7aa2f7?style=for-the-badge" />
-  </p>
-</div>
-
----
+<!-- =========================================================
+     WUMPXS — GitHub Profile README
+     Theme: Tokyo Night / Blue / Purple
+========================================================== -->
 
 <div align="center">
 
-## 👨‍💻 Over mij
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=220&section=header&text=Hey%20%F0%9F%91%8B%2C%20ik%20ben%20Wumpxs!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20FiveM%20Scripter%20%7C%20Vue%20Enthusiast&descAlignY=58&descSize=17"
+  width="100%"
+  alt="Wumpxs animated header"
+/>
 
-Ik ben een eerstejaarsstudent **Software Development** aan het **ROC Hilversum** met een grote passie voor bouwen, experimenteren en problemen oplossen met code. Of het nu gaat om een strakke webapplicatie of een custom script voor FiveM: ik vind het geweldig om ideeën vanaf nul werkend te krijgen.
+<a href="https://git.io/typing-svg">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=7AA2F7&center=true&vCenter=true&width=750&lines=Software+Development+Student;Building+modern+web+applications;FiveM+Scripting+with+Lua+5.4;Learning+Vue%2C+JavaScript+%26+backend;Turning+ideas+into+working+projects"
+    alt="Animated typing introduction"
+  />
+</a>
 
-<br>
+<br/>
 
-| 💡 Categorie | 📝 Details |
-| :--- | :--- |
-| 🎓 **Opleiding** | Software Development (Jaar 1) — ROC Hilversum |
-| 💻 **Wat ik graag bouw** | Moderne websites, webshops en custom FiveM scripts |
-| 🛒 **Huidig project** | Een complete full-stack webshop bouwen voor school |
-| 🌱 **Focus op dit moment** | Front-end bouwen met **Vue** & data opslaan in **Supabase** |
-| 🎮 **FiveM & Gaming** | Scripten in **Lua 5.4** (mechanics, UI's en server-optimalisatie) |
-| 🧠 **Mijn mindset** | *Learning by doing* — fouten maken hoort erbij, elke bug maakt je beter |
-| ⚡ **Code stijl** | Clean, overzichtelijk en altijd op zoek naar slimme oplossingen |
-| 🔥 **Waar ik energie van krijg** | Een lastige bug oplossen en een nieuw systeem live zien werken |
-| 🛵 **Buiten het coderen** | Vaak te vinden op mijn scooter om te stunten en te chillen met vrienden |
-| 🤝 **Samenwerken** | Sta altijd open voor nieuwe projecten, feedback of samen coden |
+<img src="https://komarev.com/ghpvc/?username=Wumpxs&label=PROFILE%20VIEWS&color=7aa2f7&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/Wumpxs?label=FOLLOWERS&style=for-the-badge&color=bb9af7" alt="GitHub followers"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-42b883?style=for-the-badge" alt="Learning status"/>
 
-<br>
+<br/><br/>
 
-> 💬 *"Van een leeg bestand naar een werkende applicatie — dat is waarom ik code."*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=BB9AF7&center=true&vCenter=true&width=650&lines=%E2%9A%A1+Write+code.+Break+things.+Learn.+Repeat.;%F0%9F%90%9B+Every+bug+is+another+challenge.;%F0%9F%9A%80+Always+building+something+new."
+     alt="Animated developer motto"/>
 
 </div>
 
 ---
 
-<div align="center">
+## 👨‍💻 About Me
 
-## 🧭 Hoe ik werk & waar ik op focus
+<img align="right" width="300" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Animated coding illustration"/>
+
+Hi! I'm **Wumpxs**, a Software Development student at **ROC Hilversum**.
+
+I enjoy building things, experimenting with new technologies and solving problems through code. I work on modern web applications and custom FiveM scripts, and I'm always learning something new.
+
+- 🎓 Software Development student
+- 🌐 Interested in full-stack web development
+- 🎮 FiveM scripting with Lua 5.4
+- ⚡ Currently learning Vue, JavaScript and Supabase
+- 🧠 I learn by building real projects
+- 🤝 Open to feedback and interesting collaborations
+
+<br clear="right"/>
+
+## 🧰 Tech Stack
+
+### 💻 Languages & Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,tailwind,vue&theme=dark" alt="Web development skills"/>
+</p>
+
+### 🛠️ Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,mysql,supabase&theme=dark" alt="Development tools"/>
+</p>
+
+### 🎮 Other Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=lua,linux&theme=dark" alt="Other technologies"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=42B883&center=true&vCenter=true&width=600&lines=HTML+%2F+CSS+%2F+JavaScript;Vue+3+%2F+Tailwind+%2F+Supabase;PHP+%2F+MySQL+%2F+Lua+5.4;Git+%2F+GitHub+%2F+VS+Code"
+       alt="Animated tech stack"/>
+</p>
+
+---
+
+## 🚀 What I'm Working On
+
+| Project | Description | Technologies | Status |
+|---|---|---|---|
+| 🛍️ School Webshop | A webshop with products, a shopping cart and database integration | Vue, Tailwind, Supabase | 🚧 In progress |
+| 🎮 FiveM Scripts | Custom server/client scripts, NUI interfaces and game mechanics | Lua 5.4, HTML, CSS, JS | 🔄 Ongoing |
+| 🌐 Web Development | Responsive websites and backend projects | HTML, CSS, PHP | 🔄 Ongoing |
+| 🧪 Experiments | Testing new tools, packages and ideas | JavaScript, Vue, Git | 🔄 Ongoing |
+
+---
+
+## 🧠 What I Like Building
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🎮 FiveM & Server Logic</h3>
+      <h3>🎮 FiveM Development</h3>
       <ul>
-        <li>Modulaire resource-structuur in <b>Lua 5.4</b></li>
-        <li>Strakke <b>resmon</b> (0.00ms idle) & server-side validatie</li>
-        <li>Custom <b>NUI</b> interfaces met HTML, CSS & JS</li>
-        <li>Event-driven architectuur & anti-exploit checks</li>
+        <li>Modular Lua resource structures</li>
+        <li>Server-side validation</li>
+        <li>Custom NUI interfaces</li>
+        <li>Event-driven systems</li>
+        <li>Performance-conscious scripts</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🌐 Full-Stack Web Apps</h3>
+      <h3>🌐 Web Development</h3>
       <ul>
-        <li>Component-based UI's bouwen in <b>Vue 3</b> & <b>Tailwind</b></li>
-        <li>Authenticatie, PostgreSQL & Realtime via <b>Supabase</b></li>
-        <li>Clean database-schema's & herbruikbare composables</li>
-        <li>Responsive design van schets in <b>Figma</b> tot live deploy</li>
+        <li>Reusable Vue components</li>
+        <li>Responsive user interfaces</li>
+        <li>Supabase and database integration</li>
+        <li>Clean and maintainable code</li>
+        <li>Learning full-stack architecture</li>
       </ul>
     </td>
   </tr>
 </table>
 
-</div>
-
 ---
 
-<div align="center">
-
-## ⚡ Onder de motorkap (Code Snippets)
-
-*Klik open om te zien hoe ik zowel FiveM resources als moderne webapps opbouw:*
-
-</div>
-
-<details open>
-  <summary><b>🎮 FiveM Resource Runtime — <code>wumpxs_core/server/main.lua</code></b></summary>
-
-```lua
-local Developer = {}
-Developer.__index = Developer
-
-local STACK <const> = {
-    lua      = { version = "5.4", role = "FiveM Server/Client & NUI" },
-    vue      = { version = "3.x", role = "Reactive Frontend" },
-    supabase = { role = "Postgres / Auth / Realtime" },
-    web      = { "HTML5", "CSS3", "Tailwind", "PHP", "MySQL" }
-}
-
-function Developer.new(profile)
-    return setmetatable({
-        user       = profile.user or "Wumpxs",
-        school     = "ROC Hilversum — Software Dev (Y1)",
-        mood       = profile.mood or "locking_in",
-        bugsSolved = 0,
-        stack      = STACK
-    }, Developer)
-end
-
-local function ship(task)
-    if task.broken then
-        error(("Bug caught in [%s]: %s"):format(task.module, task.reason), 0)
-    end
-    task.deployed = true
-    return ("SHIPPED :: %s -> production"):format(task.module)
-end
-
-function Developer:runPipeline(tasks)
-    for _, task in ipairs(tasks) do
-        local ok, result = xpcall(ship, debug.traceback, task)
-        while not ok do
-            self.bugsSolved = self.bugsSolved + 1
-            task.broken = false
-            ok, result = xpcall(ship, debug.traceback, task)
-        end
-        print(result)
-    end
-    return ("Done. Bugs squashed: %d"):format(self.bugsSolved)
-end
-
-CreateThread(function()
-    local wumpxs = Developer.new({ user = "Wumpxs", mood = "building" })
-    local output = wumpxs:runPipeline({
-        { module = "fivem-garage-nui",  broken = true,  reason = "NUI focus stuck" },
-        { module = "vue-supabase-shop", broken = false, reason = nil }
-    })
-    TriggerEvent("wumpxs:status", output)
-end)
-```
-
-</details>
-
-<details>
-  <summary><b>🛒 Webshop Composable — <code>useProducts.js</code> (Vue 3 + Supabase)</b></summary>
-
-```javascript
-import { ref, computed } from 'vue'
-import { supabase } from '@/lib/supabase'
-
-export function useProducts() {
-  const products = ref([])
-  const loading = ref(false)
-  const error = ref(null)
-
-  const inStockProducts = computed(() =>
-    products.value.filter((item) => item.stock > 0)
-  )
-
-  async function fetchCatalog(category = null) {
-    loading.value = true
-    error.value = null
-
-    let query = supabase
-      .from('products')
-      .select('id, name, price, stock, category, image_url')
-      .order('created_at', { ascending: false })
-
-    if (category) query = query.eq('category', category)
-
-    const { data, error: sbError } = await query
-    if (sbError) error.value = sbError.message
-    else products.value = data ?? []
-
-    loading.value = false
-  }
-
-  return { products, inStockProducts, loading, error, fetchCatalog }
-}
-```
-
-</details>
-
----
+## 📈 GitHub Statistics
 
 <div align="center">
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Talen & Frameworks die ik beheers
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,php,lua" />
-</a>
-
-### 📚 Waar ik nu mee bezig ben
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=vue,supabase,js" />
-</a>
-
-### ⚙️ Tools & Software die ik gebruik
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,mysql" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## 🚀 Uitgelichte Projecten & Focus
-
-| Project / Categorie | Beschrijving | Tech Stack | Status |
-| :--- | :--- | :--- | :--- |
-| 🛍️ **School Webshop** | Complete webshop met productoverzicht, winkelwagen en database-koppeling. | `Vue` `Tailwind` `Supabase` | 🚧 In ontwikkeling |
-| 🎮 **FiveM Scripts** | Custom server- en client-side scripts, NUI interfaces en game mechanics. | `Lua 5.4` `HTML/CSS` `FiveM` | ✅ Actief |
-| 🌐 **Web Development** | Snelle, responsive websites en back-end opdrachten voor school. | `HTML` `CSS` `PHP` `Tailwind` | ✅ Actief |
-| 🧪 **Sandbox & Experimenten** | Kleine testprojecten om nieuwe packages, databases en designs uit te proberen. | `Vue` `Supabase` `Git` | 🔄 Doorlopend |
-
-<br>
-
-### 📌 Uitgelichte Repositories
-> 💡 *Vervang `Wumpxs` bij `repo=` door de naam van je eigen repo zodra je projecten openbaar staan.*
 
 <a href="https://github.com/Wumpxs">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Wumpxs&repo=Wumpxs&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Wumpxs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Wumpxs GitHub statistics"/>
+</a>
+<a href="https://github.com/Wumpxs">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wumpxs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
 </a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://streak-stats.demolab.com?user=Wumpxs&theme=tokyonight&hide_border=true&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7AA2F7" alt="GitHub contribution streak"/>
 
-<div align="center">
+<br/><br/>
 
-## 🎯 Roadmap & Doelen
-
-- [x] De basis van HTML, CSS, Tailwind & PHP onder de knie krijgen
-- [x] Eigen scripts schrijven in Lua 5.4 voor FiveM
-- [ ] Mijn eerste volledige **Vue + Supabase** webshop afronden
-- [ ] Meer open-source projecten en eigen code op GitHub delen
-- [ ] Mijn eigen portfolio-website ontwerpen en online zetten
-- [ ] Doorgroeien tot een allround **Full-Stack Developer**
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Wumpxs&theme=tokyo-night&hide_border=true&area=true&custom_title=Wumpxs%20GitHub%20Activity" alt="GitHub activity graph"/>
 
 </div>
 
 ---
-
-<div align="center">
 
 ## 🏆 GitHub Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=Wumpxs&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Wumpxs&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies"/>
 
 </div>
 
 ---
 
+## 🐍 Contribution Snake
+
 <div align="center">
 
-## 📊 GitHub Statistieken & Activiteit
+<img src="https://raw.githubusercontent.com/Wumpxs/Wumpxs/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Wumpxs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wumpxs&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-<br><br>
+> **Note:** The contribution snake needs the GitHub Actions workflow in `.github/workflows/snake.yml`. Add the workflow from the companion file and enable Actions in your repository. The image may take a few minutes to appear after the first run.
 
-<img src="https://streak-stats.demolab.com?user=Wumpxs&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+---
 
-<br><br>
+## 🎯 Goals & Roadmap
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Wumpxs&theme=tokyo-night&hide_border=true&area=true" width="90%" />
+- [x] Learn the basics of HTML and CSS
+- [x] Start building projects with PHP
+- [x] Create custom FiveM scripts with Lua
+- [ ] Build and finish a complete Vue + Supabase webshop
+- [ ] Publish more open-source projects
+- [ ] Build and launch my own portfolio website
+- [ ] Grow into a confident full-stack developer
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1100&color=9ECE6A&center=true&vCenter=true&width=650&lines=Keep+learning.;Keep+building.;Keep+improving.;One+commit+at+a+time."
+       alt="Animated roadmap message"/>
+</div>
+
+---
+
+## 💬 Developer Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote"/>
 
 </div>
 
 ---
 
+## 📫 Connect With Me
+
 <div align="center">
 
-## 💭 Random Dev Quote
+<a href="https://github.com/Wumpxs">
+  <img src="https://img.shields.io/badge/GitHub-Wumpxs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://discord.com">
+  <img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+</a>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+<br/><br/>
 
-<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Have+a+project+idea%3F;Want+to+collaborate%3F;Feel+free+to+reach+out!"
+     alt="Animated contact message"/>
 
-## 📫 Contact & Connect
+</div>
 
-<p>
-  <a href="https://github.com/Wumpxs">
-    <img src="https://img.shields.io/badge/GitHub-Wumpxs-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://discord.com">
-    <img src="https://img.shields.io/badge/Discord-Wumpxs-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f2,100:bb9af7&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=25&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Animated footer"/>
 
 </div>
